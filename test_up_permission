@@ -1,3 +1,5 @@
 测试屏蔽后是否能提交
 移除admin权限，是否还能提交
 再次push
+一样才会限制
+不使用exclusive push情况
