@@ -2,4 +2,4 @@
 ^refs/for/refs/heads/stable_.* allow develop
 xmh not in develop,cannot push?
 
-push commit msg check,gerrit hook is installed.
+push commit msg check,gerrit hook is installed.+2
