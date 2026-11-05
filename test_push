@@ -4,3 +4,4 @@ xmh not in develop,cannot push?
 
 push commit msg check,gerrit hook is installed.+2 
 gerrit 未部署完全，hook未触发，再提交
+email 掠过了hook检查，再次触发尝试
